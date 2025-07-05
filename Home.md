@@ -47,7 +47,10 @@
 > * Shrine Location - End
 > * Description - Master of the Stars and Space
 ### (Complete list in the [Pantheon page](https://github.com/KidGameZ1/divinity_engine/wiki/Pantheon))
-
+## Community & Support
+> * ## [Modrinth Page](https://modrinth.com/mod/divinity-engine)
+> * Discord Coming Soon 
+> * [Team-member Application](https://forms.gle/AQNPgZR5XthhG3tA7)
 
 
 
