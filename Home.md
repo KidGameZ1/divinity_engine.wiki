@@ -46,7 +46,7 @@
 > * Domains - Stars, Vision, Cosmic
 > * Shrine Location - End
 > * Description - Master of the Stars and Space
-(Complete list in the [Pantheon page](https://github.com/KidGameZ1/divinity_engine/wiki/_new#))
+(Complete list in the [Pantheon page](https://github.com/KidGameZ1/divinity_engine/wiki/pantheons))
 
 
 
