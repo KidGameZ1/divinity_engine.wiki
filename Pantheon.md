@@ -2,7 +2,7 @@
 ## Below is the complete list of gods in the Divinity Engine, including their domains, shrine spawn locations, and a short description of their divine identity.
 * Solarius:
 > * Domains - Light, Justice, Day
-> * Shrine Location - Nether
+> * Shrine Location - Overworld
 > * Description - Bringer of light and justice
 * Nashara:
 > * Domains - Poison, Deception, Shadow
