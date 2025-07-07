@@ -49,7 +49,7 @@
 ### (Complete list in the [Pantheon page](https://github.com/KidGameZ1/divinity_engine/wiki/Pantheon))
 ## Community & Support
 > * [Modrinth Page](https://modrinth.com/mod/divinity-engine)
-> * Discord Coming Soon 
+> * [Discord] (https://discord.gg/WVWZKx6yQJ)
 > * [Team-member Application](https://forms.gle/AQNPgZR5XthhG3tA7)
 
 
